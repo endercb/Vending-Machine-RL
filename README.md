@@ -1,7 +1,5 @@
 # Otomat Makinesi Ürün Yenileme Kararı
 
-![Otomat Simülasyonu](otomat_simulasyon.gif)
-
 Bu proje, bir otomat makinesinin içindeki ürünlerin tükenme hızına göre lojistik ekibinin otomata en optimum ne zaman uğraması gerektiğine karar veren bir Pekiştirmeli Öğrenme ajanı içermektedir.
 
 Ajan, klasik Tabular Q-Learning algoritması kullanılarak hiçbir kural yazılmadan sadece ödül ve ceza mekanizması ile sıfırdan eğitilmiştir.
@@ -29,6 +27,8 @@ Ajanımız, hangi rafta kaç ürün kaldığını izleyerek karı maksimize edec
 *   `train.py`: Ajanı Q-Learning algoritması ile eğiten kod.
 *   `evaluate.py`: Eğitilmiş modeli test ortamında çalıştıran kod.
 *   `visualize.py`: Eğitilmiş modeli Matplotlib ile okuyarak animasyon oluşturan kod.
+
+![Otomat Simülasyonu](otomat_simulasyon.gif)
 
 ## 🚀 Çalıştırma
 
